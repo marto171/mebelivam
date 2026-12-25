@@ -72,7 +72,7 @@ export default function Biskvitki({ акцент = "#111" }: { акцент?: st
         left: 12,
         right: 12,
         bottom: 12,
-        zIndex: 70,
+        zIndex: 95,
         maxWidth: 380,
         display: "flex",
         alignItems: "center",
